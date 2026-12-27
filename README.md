@@ -1,5 +1,5 @@
 <div align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0a0a0a,50:1a1a2e,100:16213e&height=235&section=header&text=Y%C4%B1lmaz%20Arslant%C3%BCrk&fontSize=54&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=Backend%20%26%20Fullstack%20Software%20Developer%20%7C%20AI%20Systems&descAlignY=60&descSize=19&descColor=64ffda" width="100%"/>
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0a0a0a,50:1a1a2e,100:16213e&height=230&section=header&text=Y%C4%B1lmaz%20Arslant%C3%BCrk&fontSize=54&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=Backend%20%26%20Fullstack%20Software%20Developer%20%7C%20AI%20Systems&descAlignY=60&descSize=19&descColor=64ffda" width="100%"/>
 </div>
 
 <div align="center">
@@ -14,7 +14,7 @@
 <a href="https://www.linkedin.com/in/KULLANICI_ADIN">
   <img src="https://img.shields.io/badge/LinkedIn-0d1117?style=for-the-badge&logo=linkedin&logoColor=64ffda" alt="LinkedIn"/>
 </a>
-<a href="mailto:email@ornek.com">
+<a href="mailto:yarslanturk05@gmail.com">
   <img src="https://img.shields.io/badge/E--posta-0d1117?style=for-the-badge&logo=gmail&logoColor=64ffda" alt="E-posta"/>
 </a>
 &nbsp;
@@ -27,39 +27,14 @@
 
 <img src="https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif" width="100%"/>
 
-## ⚡ Sistem Profili
+## 👋 Hakkımda
 
-<table>
-<tr>
-<td width="52%" valign="top">
+Ben **Yılmaz Arslantürk** — backend mimarisi ve fullstack geliştirmeye odaklanmış bir yazılım geliştiriciyim.
 
-```yaml
-name: "Yılmaz Arslantürk"
-role: "Backend & Fullstack Developer"
-status: "Building scalable systems & AI agents"
-architecture:
-  - "Clean Architecture & Layered Services"
-  - "High-Concurrency & Distributed Systems"
-  - "LLM Integration & Autonomous Workflows"
-motto: "Make it work, make it right, make it fast."
-```
-
-</td>
-<td width="48%" valign="center" align="center">
-
-<img src="https://github-readme-stats.vercel.app/api?username=Y1lmazz1&show_icons=true&theme=tokyonight&include_all_commits=true&count_private=true&hide_border=true&bg_color=0d1117&title_color=64ffda&icon_color=64ffda&text_color=c9d1d9&rank_icon=github" width="100%"/>
-
-</td>
-</tr>
-</table>
-
-<img src="https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif" width="100%"/>
-
-## 🏆 GitHub Başarımları
-
-<div align="center">
-  <img src="https://github-profile-trophy.vercel.app/?username=Y1lmazz1&theme=tokyonight&no-frame=true&no-bg=true&margin-w=10&margin-h=10&row=1&column=7" width="100%"/>
-</div>
+- 🏗️ **Mimari:** Temiz kod, servis katmanlı tasarım ve ölçeklenebilir API'ler
+- 🤖 **Yapay Zeka:** AI agent mimarileri ve LLM destekli otomasyon sistemleri
+- 🌱 **Öğreniyorum:** Dağıtık sistemler, yüksek eşzamanlılık ve sistem tasarımı
+- 🎯 **Hedef:** Gerçek dünya problemlerine okunabilir, güvenilir ve sürdürülebilir çözümler üretmek
 
 <br/>
 
@@ -67,25 +42,58 @@ motto: "Make it work, make it right, make it fast."
 
 ## 🚀 Öne Çıkan Projeler
 
+<table>
+<tr>
+<td width="50%" valign="top">
+
+### 🌱 [Kampus-Seed](https://github.com/Y1lmazz1/Kampus-Seed)
+**Kampüs Odaklı Yazılım Projesi**
+
+Öğrenci ve kampüs süreçlerini kolaylaştırmak amacıyla geliştirilen proje.
+
+![Repo](https://img.shields.io/badge/GitHub-Kampus--Seed-0d1117?style=flat-square&logo=github&logoColor=64ffda)
+
+</td>
+<td width="50%" valign="top">
+
+### 🕌 [Ezan-Vakti-ve-etele](https://github.com/Y1lmazz1/Ezan-Vakti-ve-etele)
+**Ezan Vakti & Takip Uygulaması**
+
+Namaz vakitlerini ve günlük takibi pratik bir arayüzle sunan uygulama.
+
+![Repo](https://img.shields.io/badge/GitHub-Ezan--Vakti--ve--etele-0d1117?style=flat-square&logo=github&logoColor=64ffda)
+
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+
+### 🖥️ [Babaogul Frontend Showcase](https://github.com/Y1lmazz1/babaogul-frontend-showcase)
+**Modern Frontend Tasarım Vitrini**
+
+Responsive yerleşimler, yeniden kullanılabilir bileşenler ve akıcı animasyonlar içeren modern web vitrini.
+
+![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white)
+![Next.js](https://img.shields.io/badge/Next.js-000000?style=flat-square&logo=next.js&logoColor=white)
+![Tailwind CSS](https://img.shields.io/badge/Tailwind-38B2AC?style=flat-square&logo=tailwind-css&logoColor=white)
+
+</td>
+<td width="50%" valign="top">
+
+### 🍽️ [RMSPro](https://github.com/Y1lmazz1/RMSPro)
+**Restoran Yönetim Sistemi**
+
+Java ve JavaFX ile geliştirilmiş masaüstü restoran yönetim uygulaması. Sipariş takibi, masa yönetimi ve raporlama içerir.
+
+![Java](https://img.shields.io/badge/Java-ED8B00?style=flat-square&logo=openjdk&logoColor=white)
+![JavaFX](https://img.shields.io/badge/JavaFX-007396?style=flat-square&logo=openjdk&logoColor=white)
+![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=flat-square&logo=mysql&logoColor=white)
+
+</td>
+</tr>
+</table>
+
 <div align="center">
-
-<a href="https://github.com/Y1lmazz1/Kampus-Seed">
-  <img width="48%" src="https://github-readme-stats.vercel.app/api/pin/?username=Y1lmazz1&repo=Kampus-Seed&theme=tokyonight&hide_border=true&bg_color=0d1117&title_color=64ffda&icon_color=64ffda&text_color=c9d1d9"/>
-</a>
-<a href="https://github.com/Y1lmazz1/Ezan-Vakti-ve-etele">
-  <img width="48%" src="https://github-readme-stats.vercel.app/api/pin/?username=Y1lmazz1&repo=Ezan-Vakti-ve-etele&theme=tokyonight&hide_border=true&bg_color=0d1117&title_color=64ffda&icon_color=64ffda&text_color=c9d1d9"/>
-</a>
-
-<br/>
-
-<a href="https://github.com/Y1lmazz1/babaogul-frontend-showcase">
-  <img width="48%" src="https://github-readme-stats.vercel.app/api/pin/?username=Y1lmazz1&repo=babaogul-frontend-showcase&theme=tokyonight&hide_border=true&bg_color=0d1117&title_color=64ffda&icon_color=64ffda&text_color=c9d1d9"/>
-</a>
-<a href="https://github.com/Y1lmazz1/RMSPro">
-  <img width="48%" src="https://github-readme-stats.vercel.app/api/pin/?username=Y1lmazz1&repo=RMSPro&theme=tokyonight&hide_border=true&bg_color=0d1117&title_color=64ffda&icon_color=64ffda&text_color=c9d1d9"/>
-</a>
-
-<br/><br/>
 
 [![Tüm Repolar](https://img.shields.io/badge/%E2%86%92%20T%C3%BCm%20Projeleri%20Ke%C5%9Ffet-0d1117?style=for-the-badge&logo=github&logoColor=64ffda)](https://github.com/Y1lmazz1?tab=repositories)
 
@@ -95,7 +103,19 @@ motto: "Make it work, make it right, make it fast."
 
 <img src="https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif" width="100%"/>
 
-## 🧊 3D Katkı Haritası & 🐍 Snake
+## 📊 İstatistikler & Canlı Aktivite
+
+<div align="center">
+  <img src="https://streak-stats.demolab.com?user=Y1lmazz1&theme=tokyonight&hide_border=true&background=0D1117&ring=64FFDA&fire=64FFDA&currStreakLabel=64FFDA&sideLabels=c9d1d9&dates=8b949e" width="490"/>
+</div>
+
+<br/>
+
+<div align="center">
+  <img src="https://github-readme-activity-graph.vercel.app/graph?username=Y1lmazz1&theme=tokyo-night&hide_border=true&bg_color=0d1117&color=64ffda&line=64ffda&point=ffffff&area=true&area_color=64ffda" width="100%"/>
+</div>
+
+<br/>
 
 <div align="center">
   <img src="https://raw.githubusercontent.com/Y1lmazz1/Y1lmazz1/main/profile-3d-contrib/profile-night-rainbow.svg" width="100%"/>
@@ -105,23 +125,6 @@ motto: "Make it work, make it right, make it fast."
 
 <div align="center">
   <img src="https://raw.githubusercontent.com/Y1lmazz1/Y1lmazz1/output/github-contribution-grid-snake-dark.svg" width="100%"/>
-</div>
-
-<br/>
-
-<img src="https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif" width="100%"/>
-
-## 📊 İstatistikler & Canlı Aktivite
-
-<div align="center">
-  <img height="185" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Y1lmazz1&layout=compact&theme=tokyonight&hide_border=true&bg_color=0d1117&title_color=64ffda&text_color=c9d1d9&langs_count=8"/>
-  <img height="185" src="https://streak-stats.demolab.com?user=Y1lmazz1&theme=tokyonight&hide_border=true&background=0D1117&ring=64FFDA&fire=64FFDA&currStreakLabel=64FFDA&sideLabels=c9d1d9&dates=8b949e"/>
-</div>
-
-<br/>
-
-<div align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=Y1lmazz1&theme=tokyo-night&hide_border=true&bg_color=0d1117&color=64ffda&line=64ffda&point=ffffff&area=true&area_color=64ffda" width="100%"/>
 </div>
 
 <br/>
