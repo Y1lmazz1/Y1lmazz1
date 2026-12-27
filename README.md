@@ -129,12 +129,6 @@ Java ve JavaFX ile geliştirilmiş masaüstü restoran yönetim uygulaması. Sip
 
 <br/>
 
-### ⚡ Son GitHub Aktivitelerim
-<!--START_SECTION:activity-->
-<!--END_SECTION:activity-->
-
-<br/>
-
 <div align="center">
   <img src="https://quotes-github-readme.vercel.app/api?type=horizontal&theme=tokyonight" alt="Dev Quote"/>
 </div>
