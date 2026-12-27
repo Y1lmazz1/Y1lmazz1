@@ -130,11 +130,5 @@ Java ve JavaFX ile geliştirilmiş masaüstü restoran yönetim uygulaması. Sip
 <br/>
 
 <div align="center">
-  <img src="https://quotes-github-readme.vercel.app/api?type=horizontal&theme=tokyonight" alt="Dev Quote"/>
-</div>
-
-<br/>
-
-<div align="center">
   <img src="https://capsule-render.vercel.app/api?type=waving&color=0:16213e,50:1a1a2e,100:0a0a0a&height=115&section=footer" width="100%"/>
 </div>
