@@ -33,13 +33,15 @@
 
 ### 👋 Hakkımda
 
-Ben **Yılmaz Arslantürk** — backend mimarisi ve fullstack geliştirmeye odaklanmış bir yazılım geliştiriciyim.
-
-- 🏗️ **Mimari:** Temiz kod, servis katmanlı tasarım ve ölçeklenebilir API'ler
-- 🤖 **Yapay Zeka:** AI agent mimarileri ve LLM destekli otomasyon sistemleri
-- 🌱 **Öğreniyorum:** Dağıtık sistemler, yüksek eşzamanlılık ve sistem tasarımı
-- ⚡ **Yaklaşım:** Sadece çalışan değil; okunabilir, test edilebilir ve sürdürülebilir yazılım
-- 🎯 **Hedef:** Gerçek dünya problemlerine yüksek etkili mühendislik çözümleri üretmek
+```yaml
+developer: "Yılmaz Arslantürk"
+role: "Backend & Fullstack Developer"
+focus:
+  - "Temiz mimari & servis katmanlı tasarım"
+  - "AI agent mimarisi & LLM entegrasyonu"
+  - "Ölçeklenebilir API & dağıtık sistemler"
+goal: "Gerçek dünya problemlerine çalışan, sürdürülebilir çözümler"
+```
 
 <br clear="right"/>
 
@@ -47,62 +49,37 @@ Ben **Yılmaz Arslantürk** — backend mimarisi ve fullstack geliştirmeye odak
 
 <img src="https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif" width="100%"/>
 
-## 🚀 Öne Çıkan Projeler
-
-<table>
-<tr>
-<td width="50%" valign="top">
-
-### 🌱 [Kampus-Seed](https://github.com/Y1lmazz1/Kampus-Seed)
-**Kampüs Odaklı Yazılım Projesi**
-
-*Buraya projenin ne yaptığını ve çözdüğü problemi anlatan 1-2 cümlelik kısa açıklama yazabilirsin.*
-
-![Repo](https://img.shields.io/badge/GitHub-Y1lmazz1%2FKampus--Seed-0d1117?style=flat-square&logo=github&logoColor=64ffda)
-![Tech](https://img.shields.io/badge/Stack-G%C3%BCncellenecek-1a1a2e?style=flat-square&logo=codeforces&logoColor=64ffda)
-
-</td>
-<td width="50%" valign="top">
-
-### 🕌 [Ezan-Vakti-ve-etele](https://github.com/Y1lmazz1/Ezan-Vakti-ve-etele)
-**Ezan Vakti & Takip Uygulaması**
-
-*Buraya projenin ne yaptığını ve temel özelliklerini anlatan 1-2 cümlelik kısa açıklama yazabilirsin.*
-
-![Repo](https://img.shields.io/badge/GitHub-Y1lmazz1%2FEzan--Vakti--ve--etele-0d1117?style=flat-square&logo=github&logoColor=64ffda)
-![Tech](https://img.shields.io/badge/Stack-G%C3%BCncellenecek-1a1a2e?style=flat-square&logo=codeforces&logoColor=64ffda)
-
-</td>
-</tr>
-<tr>
-<td width="50%" valign="top">
-
-### 🖥️ [Babaogul Frontend Showcase](https://github.com/Y1lmazz1/babaogul-frontend-showcase)
-**Modern Frontend Tasarım Vitrini**
-
-Modern UI bileşenleri, responsive yerleşimler ve akıcı animasyon örnekleri ile hazırlanmış showcase projesi.
-
-![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white)
-![Next.js](https://img.shields.io/badge/Next.js-000000?style=flat-square&logo=next.js&logoColor=white)
-![Tailwind CSS](https://img.shields.io/badge/Tailwind-38B2AC?style=flat-square&logo=tailwind-css&logoColor=white)
-
-</td>
-<td width="50%" valign="top">
-
-### 🍽️ [RMSPro](https://github.com/Y1lmazz1/RMSPro)
-**Restoran Yönetim Sistemi**
-
-Java ve JavaFX ile geliştirilmiş masaüstü restoran yönetim uygulaması. Sipariş takibi, masa yönetimi ve raporlama içerir.
-
-![Java](https://img.shields.io/badge/Java-ED8B00?style=flat-square&logo=openjdk&logoColor=white)
-![JavaFX](https://img.shields.io/badge/JavaFX-007396?style=flat-square&logo=openjdk&logoColor=white)
-![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=flat-square&logo=mysql&logoColor=white)
-
-</td>
-</tr>
-</table>
+## 🏆 GitHub Başarımları
 
 <div align="center">
+  <img src="https://github-profile-trophy.vercel.app/?username=Y1lmazz1&theme=tokyonight&no-frame=true&no-bg=true&margin-w=10&margin-h=10&row=1&column=6" width="100%"/>
+</div>
+
+<br/>
+
+<img src="https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif" width="100%"/>
+
+## 🚀 Öne Çıkan Projeler
+
+<div align="center">
+
+<a href="https://github.com/Y1lmazz1/Kampus-Seed">
+  <img width="48%" src="https://github-readme-stats.vercel.app/api/pin/?username=Y1lmazz1&repo=Kampus-Seed&theme=tokyonight&hide_border=true&bg_color=0d1117&title_color=64ffda&icon_color=64ffda&text_color=c9d1d9"/>
+</a>
+<a href="https://github.com/Y1lmazz1/Ezan-Vakti-ve-etele">
+  <img width="48%" src="https://github-readme-stats.vercel.app/api/pin/?username=Y1lmazz1&repo=Ezan-Vakti-ve-etele&theme=tokyonight&hide_border=true&bg_color=0d1117&title_color=64ffda&icon_color=64ffda&text_color=c9d1d9"/>
+</a>
+
+<br/>
+
+<a href="https://github.com/Y1lmazz1/babaogul-frontend-showcase">
+  <img width="48%" src="https://github-readme-stats.vercel.app/api/pin/?username=Y1lmazz1&repo=babaogul-frontend-showcase&theme=tokyonight&hide_border=true&bg_color=0d1117&title_color=64ffda&icon_color=64ffda&text_color=c9d1d9"/>
+</a>
+<a href="https://github.com/Y1lmazz1/RMSPro">
+  <img width="48%" src="https://github-readme-stats.vercel.app/api/pin/?username=Y1lmazz1&repo=RMSPro&theme=tokyonight&hide_border=true&bg_color=0d1117&title_color=64ffda&icon_color=64ffda&text_color=c9d1d9"/>
+</a>
+
+<br/><br/>
 
 [![Tüm Repolar](https://img.shields.io/badge/%E2%86%92%20T%C3%BCm%20Projeleri%20Ke%C5%9Ffet-0d1117?style=for-the-badge&logo=github&logoColor=64ffda)](https://github.com/Y1lmazz1?tab=repositories)
 
